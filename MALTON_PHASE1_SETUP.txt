@@ -1,0 +1,76 @@
+=========================================
+MALTON AI TERMINAL PHASE 1 BUILD
+=========================================
+
+INSTALL PACKAGES
+
+npm install lucide-react framer-motion clsx tailwind-merge lightweight-charts
+
+=========================================
+CREATE FILES
+=========================================
+
+src\components\layout\TerminalLayout.tsx
+src\components\layout\LeftSidebar.tsx
+src\components\layout\CenterChart.tsx
+src\components\layout\RightPanel.tsx
+src\components\layout\BottomDock.tsx
+
+=========================================
+CREATE COMPONENTS
+=========================================
+
+src\components\watchlist\WatchlistPanel.tsx
+src\components\positions\PositionsPanel.tsx
+src\components\signals\SignalEngine.tsx
+src\components\ai\AICommandCenter.tsx
+src\components\news\NewsFeed.tsx
+
+=========================================
+THEME
+=========================================
+
+Background: #050505
+Panel: #0A0A0A
+Border: #151515
+
+Primary Green: #00FF88
+Danger Red: #FF5252
+
+Text: #D0D0D0
+Muted: #666666
+
+=========================================
+LAYOUT
+=========================================
+
+LEFT:
+- Watchlist
+- Positions
+
+CENTER:
+- Trading Chart
+- Timeframes
+
+RIGHT:
+- AI Command Center
+- Signal Engine
+
+BOTTOM:
+- Logs
+- News
+- Risk Engine
+- Portfolio
+
+=========================================
+NEXT PHASE
+=========================================
+
+- BOS
+- CHOCH
+- FVG
+- Order Blocks
+- Liquidity Sweeps
+- Market Structure
+- AI Bias Engine
+- MT5 Execution

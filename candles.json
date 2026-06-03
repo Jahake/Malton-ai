@@ -1,0 +1,5 @@
+{
+  "candles": [],
+  "connected": false,
+  "error": "Object of type ndarray is not JSON serializable"
+}

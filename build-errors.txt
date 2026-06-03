@@ -1,0 +1,91 @@
+
+> malton-ai@1.0.0 build
+> tsc && vite build
+
+src/App.tsx(3,28): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean './components/dashboard/DashboardPanel.js'?
+src/App.tsx(4,25): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean './components/market/MarketPanel.js'?
+src/App.tsx(5,28): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean './components/ai/AITradingPanel.js'?
+src/App.tsx(6,29): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean './components/strategies/StrategiesPanel.js'?
+src/App.tsx(7,26): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean './components/signals/SignalsPanel.js'?
+src/App.tsx(8,28): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean './components/portfolio/PortfolioPanel.js'?
+src/App.tsx(9,28): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean './components/execution/ExecutionPanel.js'?
+src/App.tsx(10,23): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean './components/risk/RiskPanel.js'?
+src/App.tsx(11,23): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean './components/news/NewsPanel.js'?
+src/App.tsx(12,23): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean './components/logs/LogsPanel.js'?
+src/components/dashboard/DashboardPanel.tsx(2,44): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean '../../api/marketApi.js'?
+src/components/dashboard/DashboardPanel.tsx(3,36): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean '../../charts/createTradingChart.js'?
+src/components/risk/RiskPanel.tsx(46,21): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'SetStateAction<string>'.
+  Type 'undefined' is not assignable to type 'SetStateAction<string>'.
+src/components/SignalConsole.tsx(1,59): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean '../store/marketStore.js'?
+src/components/SignalConsole.tsx(1,117): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean '../store/executionStore.js'?
+src/components/signals/SignalsPanel.tsx(138,20): error TS2532: Object is possibly 'undefined'.
+src/components/signals/SignalsPanel.tsx(148,19): error TS2532: Object is possibly 'undefined'.
+src/components/signals/SignalsPanel.tsx(153,18): error TS2532: Object is possibly 'undefined'.
+src/components/signals/SignalsPanel.tsx(166,20): error TS2532: Object is possibly 'undefined'.
+src/components/signals/SignalsPanel.tsx(176,20): error TS2532: Object is possibly 'undefined'.
+src/components/signals/SignalsPanel.tsx(186,20): error TS2532: Object is possibly 'undefined'.
+src/components/signals/SignalsPanel.tsx(203,22): error TS2532: Object is possibly 'undefined'.
+src/components/signals/SignalsPanel.tsx(213,33): error TS2532: Object is possibly 'undefined'.
+src/components/SMCChart.tsx(1,73): error TS1484: 'IChartApi' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/SMCChart.tsx(1,84): error TS1484: 'ISeriesApi' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/SMCChart.tsx(1,174): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean '../store/marketStore.js'?
+src/components/SMCChart.tsx(1,449): error TS7006: Parameter 'state' implicitly has an 'any' type.
+src/components/SMCChart.tsx(1,1550): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/components/strategies/StrategiesPanel.tsx(124,20): error TS2532: Object is possibly 'undefined'.
+src/components/strategies/StrategiesPanel.tsx(133,18): error TS2532: Object is possibly 'undefined'.
+src/components/strategies/StrategiesPanel.tsx(147,20): error TS2532: Object is possibly 'undefined'.
+src/components/strategies/StrategiesPanel.tsx(157,20): error TS2532: Object is possibly 'undefined'.
+src/components/strategies/StrategiesPanel.tsx(173,20): error TS2532: Object is possibly 'undefined'.
+src/hooks/useMarketStream.ts(2,24): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean '../socket/socketClient.js'?
+src/hooks/useMarketStream.ts(3,32): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean '../store/marketStore.js'?
+src/hooks/useMarketStream.ts(9,8): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/hooks/useMarketStream.ts(16,8): error TS7006: Parameter 'tick' implicitly has an 'any' type.
+src/main.tsx(3,17): error TS2835: Relative import paths need explicit file extensions in ECMAScript imports when '--moduleResolution' is 'node16' or 'nodenext'. Did you mean './App.js'?
+src/main.tsx(4,8): error TS2882: Cannot find module or type declarations for side-effect import of './index.css'.
+src/store/marketStore.ts(1,1): error TS2349: This expression is not callable.
+  Type 'String' has no call signatures.
+src/utils/smcEngine.ts(1,1006): error TS2345: Argument of type 'Candle | undefined' is not assignable to parameter of type 'Candle'.
+  Type 'undefined' is not assignable to type 'Candle'.
+src/utils/smcEngine.ts(1,1187): error TS2345: Argument of type 'Candle | undefined' is not assignable to parameter of type 'Candle'.
+  Type 'undefined' is not assignable to type 'Candle'.
+src/utils/smcEngine.ts(1,1232): error TS2532: Object is possibly 'undefined'.
+src/utils/smcEngine.ts(1,1527): error TS18048: 'current' is possibly 'undefined'.
+src/utils/smcEngine.ts(1,1542): error TS2532: Object is possibly 'undefined'.
+src/utils/smcEngine.ts(1,1565): error TS18048: 'current' is possibly 'undefined'.
+src/utils/smcEngine.ts(1,1580): error TS2532: Object is possibly 'undefined'.
+src/utils/smcEngine.ts(1,1603): error TS18048: 'current' is possibly 'undefined'.
+src/utils/smcEngine.ts(1,1618): error TS2532: Object is possibly 'undefined'.
+src/utils/smcEngine.ts(1,1641): error TS18048: 'current' is possibly 'undefined'.
+src/utils/smcEngine.ts(1,1656): error TS2532: Object is possibly 'undefined'.
+src/utils/smcEngine.ts(1,1714): error TS18048: 'current' is possibly 'undefined'.
+src/utils/smcEngine.ts(1,1734): error TS18048: 'current' is possibly 'undefined'.
+src/utils/smcEngine.ts(1,1793): error TS18048: 'current' is possibly 'undefined'.
+src/utils/smcEngine.ts(1,1807): error TS2532: Object is possibly 'undefined'.
+src/utils/smcEngine.ts(1,1829): error TS18048: 'current' is possibly 'undefined'.
+src/utils/smcEngine.ts(1,1843): error TS2532: Object is possibly 'undefined'.
+src/utils/smcEngine.ts(1,1865): error TS18048: 'current' is possibly 'undefined'.
+src/utils/smcEngine.ts(1,1879): error TS2532: Object is possibly 'undefined'.
+src/utils/smcEngine.ts(1,1901): error TS18048: 'current' is possibly 'undefined'.
+src/utils/smcEngine.ts(1,1915): error TS2532: Object is possibly 'undefined'.
+src/utils/smcEngine.ts(1,1971): error TS18048: 'current' is possibly 'undefined'.
+src/utils/smcEngine.ts(1,1990): error TS18048: 'current' is possibly 'undefined'.
+src/utils/smcEngine.ts(1,2486): error TS18048: 'currentATR' is possibly 'undefined'.
+src/utils/smcEngine.ts(1,2533): error TS18048: 'candle2' is possibly 'undefined'.
+src/utils/smcEngine.ts(1,2549): error TS18048: 'candle2' is possibly 'undefined'.
+src/utils/smcEngine.ts(1,2583): error TS18048: 'currentATR' is possibly 'undefined'.
+src/utils/smcEngine.ts(1,2618): error TS18048: 'candle3' is possibly 'undefined'.
+src/utils/smcEngine.ts(1,2632): error TS18048: 'candle1' is possibly 'undefined'.
+src/utils/smcEngine.ts(1,2679): error TS18048: 'candle2' is possibly 'undefined'.
+src/utils/smcEngine.ts(1,2795): error TS18048: 'candle3' is possibly 'undefined'.
+src/utils/smcEngine.ts(1,2816): error TS18048: 'candle1' is possibly 'undefined'.
+src/utils/smcEngine.ts(1,2844): error TS18048: 'candle2' is possibly 'undefined'.
+src/utils/smcEngine.ts(1,2889): error TS18048: 'candle1' is possibly 'undefined'.
+src/utils/smcEngine.ts(1,2903): error TS18048: 'candle3' is possibly 'undefined'.
+src/utils/smcEngine.ts(1,2950): error TS18048: 'candle2' is possibly 'undefined'.
+src/utils/smcEngine.ts(1,3066): error TS18048: 'candle1' is possibly 'undefined'.
+src/utils/smcEngine.ts(1,3087): error TS18048: 'candle3' is possibly 'undefined'.
+src/utils/smcEngine.ts(1,3115): error TS18048: 'candle2' is possibly 'undefined'.
+src/utils/smcEngine.ts(1,3304): error TS18048: 'latestCandle' is possibly 'undefined'.
+src/utils/smcEngine.ts(1,3380): error TS18048: 'latestCandle' is possibly 'undefined'.
+src/utils/smcEngine.ts(1,3436): error TS18048: 'latestCandle' is possibly 'undefined'.
+src/utils/smcEngine.ts(1,3510): error TS18048: 'latestCandle' is possibly 'undefined'.

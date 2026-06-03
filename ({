@@ -1,0 +1,1 @@
+  updateLastCandle: (candle) = candles: [...state.candles.slice(0, -1), candle] })),
